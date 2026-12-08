@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "874868156181",
+    "project_id": "savebite-962be",
+    "storage_bucket": "savebite-962be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:874868156181:android:a837895e50fe6f13bbab1c",
+        "android_client_info": {
+          "package_name": "com.example.frontend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsoQp5a0j5iBRVBKpQu9tSB9wivkkUM4Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
